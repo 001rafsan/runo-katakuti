@@ -1,6 +1,9 @@
 // What the menu, the rules page and the cards of RUNO Katakuti say and look like
 const BIG = { X: 'X', O: 'O', T: '△', S: '□', W: 'WIN' }, SUB = { X: 'কাটা', O: 'গোল্লা', T: 'ত্রিভুজ', S: 'চৌকো', W: 'জয়' };
 export default {
+  // the menu's mood (vibe.js) and the game's own place (public/home)
+  vibe: { name: 'katakuti', motif: 'xo', start: 'দাগ দাও', line: 'নয়টা বোর্ড, একটাই জয়', vars: { hot: '#2fe0ff', ink: '#00222b', r: '8px', skew: '0deg', track: '-.02em' }, keys: [['Enter', 'শুরু'], ['← →', 'কতজন'], ['Esc', 'মেনু']] },
+  home: { bg: '#07070a', ember: '#4ae0ff', glow: [0.1, 0.7, 1], core: [0.7, 0.98, 1] },
   key: 'katakuti', tag: 'KATAKUTI', top: 'THREE · IN · A ROW', piece: 'চিহ্ন',
   showcase: [['r', 'X'], ['b', 'O'], ['g', 'T'], ['y', 'S'], ['r', 'O'], ['b', 'X'], ['g', 'S'], ['y', 'T'], ['p', 'W'], ['x', 'back']],
   toss: [['r', 'X'], ['b', 'O'], ['g', 'T'], ['y', 'S'], ['p', 'W'], ['r', 'O'], ['b', 'X'], ['g', 'W']],
